@@ -1,0 +1,12 @@
+{
+  "id": "badanmu",
+  "name": "巴旦木AI中转",
+  "url": "https://bdm.gpt.mk",
+  "description": "号池溯源公开（30秒刷新）与每小时智商监控，支持385+模型，兼容OpenAI、Anthropic与Gemini接口，提供Claude Code、Codex、Cursor一键配置。",
+  "categories": ["claude-code", "general"],
+  "models": ["claude", "gpt", "gemini"],
+  "currency": "CNY",
+  "billing": ["pay-as-you-go"],
+  "status": "active",
+  "notes": "Base URL：https://api-bdm.gpt.mk/v1；¥1=$1，GPT特价0.04x、Claude Max 0.80x；新人1元测试金；客服QQ 2025410401、QQ群554610578、微信B1ndNesyZz；详细介绍：https://github.com/B1ndNesy-Zz/badanmu-ai-api"
+}
