@@ -1,0 +1,14 @@
+{
+  "id": "picode",
+  "name": "PiCode AI",
+  "homepage": "https://picode.ai",
+  "api_base": "https://api.picode.ai/v1",
+  "affiliate": null,
+  "submitted_by": "gluttongary",
+  "submitted_at": "2026-12-29",
+  "notes": "Unified API for Claude Code and Codex; pay-as-you-go, WeChat Pay/Alipay; free quota via customer service. Docs: https://news.picode.ai",
+  "verification": {
+    "status": "unverified",
+    "report": null
+  }
+}
